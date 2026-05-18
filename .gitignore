@@ -1,0 +1,10 @@
+
+# Virtual environment — never upload this
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Environment config (if you later use .env files)
+.env
